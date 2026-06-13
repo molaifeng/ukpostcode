@@ -1,0 +1,27 @@
+# --- macOS / editor ---
+.DS_Store
+.idea/
+
+# --- local agent / session artifacts ---
+.sisyphus/
+
+# --- temporary builder artifacts ---
+temp_postcodes.csv
+postcodes.zip
+
+# --- generated databases ---
+*.db
+*.db.zip
+*.db-shm
+*.db-wal
+
+# --- keep small test fixture database ---
+!testdata/
+!testdata/uk_postcodes_test.db
+
+# --- benchmark / profile / coverage outputs ---
+*.out
+*.prof
+mem.out
+cpu.out
+coverage.out
